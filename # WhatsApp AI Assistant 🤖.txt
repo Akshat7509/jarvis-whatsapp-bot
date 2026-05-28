@@ -1,0 +1,165 @@
+# WhatsApp AI Assistant 🤖
+
+A powerful AI-powered WhatsApp chatbot built using Flask, Groq API, Meta WhatsApp Cloud API, and Render.
+
+This assistant can receive WhatsApp messages, process them using advanced LLMs (Llama 3.3 via Groq), and reply automatically in real time.
+
+---
+
+# 🚀 Features
+
+- WhatsApp chatbot integration
+- Groq AI inference
+- Llama 3.3 70B model
+- Real-time replies
+- Cloud deployment on Render
+- Secure environment variables
+- Webhook architecture
+
+---
+
+# 🏗️ Tech Stack
+
+- Python
+- Flask
+- Groq API
+- Meta WhatsApp Cloud API
+- Render
+- GitHub
+
+---
+
+# 📂 Project Structure
+
+```bash
+JarvisBot/
+│
+├── app.py
+├── requirements.txt
+├── Procfile
+└── README.md
+```
+
+---
+
+# ⚙️ Installation
+
+## Clone Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/jarvis-whatsapp-bot.git
+cd jarvis-whatsapp-bot
+```
+
+---
+
+## Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+Activate:
+
+### Windows
+
+```bash
+.\venv\Scripts\activate
+```
+
+---
+
+## Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# 🔑 Environment Variables
+
+Add these variables in Render or locally.
+
+| Variable | Description |
+|---|---|
+| GROQ_API_KEY | Groq API key |
+| WHATSAPP_ACCESS_TOKEN | Meta WhatsApp token |
+| WHATSAPP_PHONE_NUMBER_ID | WhatsApp phone number ID |
+
+---
+
+# ▶️ Run Locally
+
+```bash
+python app.py
+```
+
+---
+
+# 🌍 Deployment
+
+Hosted on Render.
+
+## Build Command
+
+```bash
+pip install -r requirements.txt
+```
+
+## Start Command
+
+```bash
+gunicorn app:app
+```
+
+---
+
+# 🔗 Webhook URL
+
+```text
+https://your-render-url.onrender.com/webhook
+```
+
+Verify token:
+
+```text
+jarvis123
+```
+
+---
+
+# 🧠 AI Model
+
+Using:
+
+```text
+llama-3.3-70b-versatile
+```
+
+via Groq API.
+
+---
+
+# 📸 Future Improvements
+
+- Voice message support
+- Image understanding
+- PDF/document chat
+- Memory system
+- Web search
+- AI image generation
+
+---
+
+# 🛡️ Security
+
+Never hardcode API keys or access tokens.
+
+Always use environment variables.
+
+---
+
+# 👨‍💻 Author
+
+Built by Akshat Jain 🚀
